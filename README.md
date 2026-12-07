@@ -2,6 +2,8 @@
 
 EagleEye is a configurable robotics vision system for AprilTag localization and object detection. It runs multiple cameras and pipelines on Linux hardware, with a WebUI for setup and a robot-side NetworkTables library.
 
+Built by [Elliot Scully](https://elliotscully.dev) ([GitHub](https://github.com/ElliotScully)) at [Scythe Engineering](https://scytheengineering.com). For how it works under the hood, read [How EagleEye works](https://elliotscully.dev/articles/eagleeye/).
+
 ![EagleEye in action: live camera feed, dragging and connecting a pipeline operation, temporal acceleration, AprilTag detection previews, and an interactive 3D field view](media/eagleeye-demo.gif)
 
 ## Documentation
